@@ -219,7 +219,7 @@
    "metricas": {
     "views": null,
     "curtidas": 78000,
-    "comentarios": 711,
+    "comentarios": 712,
     "compartilhamentos": null,
     "reposts": null
    },
@@ -290,12 +290,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-11-26T12:02:02+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 78000,
+     "comentarios": 712,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-04T07:46:27+00:00"
     }
    ],
-   "ultima_coleta": "2026-11-26T12:02:02+00:00",
-   "ultima_tentativa": "2026-11-26T12:02:02+00:00",
+   "ultima_coleta": "2026-12-04T07:46:27+00:00",
+   "ultima_tentativa": "2026-12-04T07:46:27+00:00",
    "erro": null,
-   "seguidores": 639080
+   "seguidores": 639187
   },
   {
    "id": "DGDqt_upyhu",
