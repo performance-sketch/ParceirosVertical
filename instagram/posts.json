@@ -16,7 +16,7 @@
    "thumb": "instagram/thumbs/Db3dYwcCMQb.jpg",
    "metricas": {
     "views": null,
-    "curtidas": 1583,
+    "curtidas": 1581,
     "comentarios": 66,
     "compartilhamentos": null,
     "reposts": null
@@ -102,12 +102,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-11-28T20:56:13+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 1581,
+     "comentarios": 66,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-05T21:47:32+00:00"
     }
    ],
-   "ultima_coleta": "2026-11-28T20:56:13+00:00",
-   "ultima_tentativa": "2026-11-28T20:56:13+00:00",
+   "ultima_coleta": "2026-12-05T21:47:32+00:00",
+   "ultima_tentativa": "2026-12-05T21:47:32+00:00",
    "erro": null,
-   "seguidores": 56621
+   "seguidores": 56874
   },
   {
    "id": "DblvCJ8hW6k",
