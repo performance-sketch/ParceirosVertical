@@ -314,12 +314,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-12-04T07:46:27+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 78000,
+     "comentarios": 712,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-11T20:37:04+00:00"
     }
    ],
-   "ultima_coleta": "2026-12-04T07:46:27+00:00",
-   "ultima_tentativa": "2026-12-04T07:46:27+00:00",
+   "ultima_coleta": "2026-12-11T20:37:04+00:00",
+   "ultima_tentativa": "2026-12-11T20:37:04+00:00",
    "erro": null,
-   "seguidores": 639187
+   "seguidores": 638668
   },
   {
    "id": "DGDqt_upyhu",
