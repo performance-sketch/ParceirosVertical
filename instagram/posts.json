@@ -132,8 +132,8 @@
    "legenda": "Ad | One of the most unforgettable experiences we’ve ever had 🇧🇷🚁\n\nIf this is on your bucket list, you can use my code AMANDA for 5% off @vertical.rio \n.\n.\n.\n.\n.\n#rio #brasil #helicopter #helicopterrio #riodejaneiro",
    "thumb": "instagram/thumbs/DblvCJ8hW6k.jpg",
    "metricas": {
-    "views": 84014,
-    "curtidas": 1677,
+    "views": null,
+    "curtidas": 1683,
     "comentarios": 57,
     "compartilhamentos": null,
     "reposts": null
@@ -203,12 +203,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-12-03T11:58:55+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 1683,
+     "comentarios": 57,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-11T03:55:46+00:00"
     }
    ],
-   "ultima_coleta": "2026-12-03T11:58:55+00:00",
-   "ultima_tentativa": "2026-12-03T11:58:55+00:00",
+   "ultima_coleta": "2026-12-11T03:55:46+00:00",
+   "ultima_tentativa": "2026-12-11T03:55:46+00:00",
    "erro": null,
-   "seguidores": 56791
+   "seguidores": 56785
   },
   {
    "id": "CwX3sCyvMNW",
@@ -401,12 +409,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-12-03T11:59:08+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 14000,
+     "comentarios": 349,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-11T03:55:51+00:00"
     }
    ],
-   "ultima_coleta": "2026-12-03T11:59:08+00:00",
-   "ultima_tentativa": "2026-12-03T11:59:08+00:00",
+   "ultima_coleta": "2026-12-11T03:55:51+00:00",
+   "ultima_tentativa": "2026-12-11T03:55:51+00:00",
    "erro": null,
-   "seguidores": 1737692
+   "seguidores": 1737096
   }
  ]
 }
