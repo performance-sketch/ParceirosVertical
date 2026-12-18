@@ -141,7 +141,7 @@
    "thumb": "instagram/thumbs/DblvCJ8hW6k.jpg",
    "metricas": {
     "views": null,
-    "curtidas": 1683,
+    "curtidas": 1687,
     "comentarios": 57,
     "compartilhamentos": null,
     "reposts": null
@@ -219,12 +219,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-12-11T03:55:46+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 1687,
+     "comentarios": 57,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-18T08:19:26+00:00"
     }
    ],
-   "ultima_coleta": "2026-12-11T03:55:46+00:00",
-   "ultima_tentativa": "2026-12-11T03:55:46+00:00",
+   "ultima_coleta": "2026-12-18T08:19:26+00:00",
+   "ultima_tentativa": "2026-12-18T08:19:26+00:00",
    "erro": null,
-   "seguidores": 56785
+   "seguidores": 57715
   },
   {
    "id": "CwX3sCyvMNW",
@@ -433,12 +441,20 @@
      "compartilhamentos": null,
      "reposts": null,
      "em": "2026-12-11T03:55:51+00:00"
+    },
+    {
+     "views": null,
+     "curtidas": 14000,
+     "comentarios": 349,
+     "compartilhamentos": null,
+     "reposts": null,
+     "em": "2026-12-18T08:19:33+00:00"
     }
    ],
-   "ultima_coleta": "2026-12-11T03:55:51+00:00",
-   "ultima_tentativa": "2026-12-11T03:55:51+00:00",
+   "ultima_coleta": "2026-12-18T08:19:33+00:00",
+   "ultima_tentativa": "2026-12-18T08:19:33+00:00",
    "erro": null,
-   "seguidores": 1737096
+   "seguidores": 1738635
   }
  ]
 }
